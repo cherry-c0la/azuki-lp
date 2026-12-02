@@ -76,8 +76,8 @@ const App: React.FC = () => {
                 />
               </div>
               <div className="profile-body">
-                <p className="profile-role">代表取締役 / 山本税務会計事務所 所長</p>
-                <p className="profile-name"><span>税理士</span>山本 尚輝</p>
+                <p className="profile-role">代表取締役</p>
+                <p className="profile-name">山本 尚輝</p>
                 <ul className="profile-qualifications">
                   <li>税理士</li>
                   <li>財務認定アドバイザー<span>（経営革新等支援機関推進協議会）</span></li>
@@ -87,6 +87,8 @@ const App: React.FC = () => {
                   中小企業の経営者の皆さまが、お金の不安なく本業に打ち込める環境をつくりたい。そんな思いから、AZUKI総合コンサルティングを立ち上げました。財務認定アドバイザーとして、決算書の読み解きから資金繰りの改善、金融機関との関係づくりまで、経営者の一番身近な相談相手として伴走します。
                 </p>
                 <dl className="profile-history">
+                  <dt>所属</dt>
+                  <dd>株式会社AZUKI総合コンサルティング 代表取締役<br />山本税務会計事務所 所長</dd>
                   <dt>出身</dt>
                   <dd>大阪府</dd>
                   <dt>平成30年</dt>

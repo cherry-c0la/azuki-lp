@@ -181,6 +181,204 @@ h2 {
   color: var(--dark-gray-color);
 }
 
+/* Representative Profile Section */
+.profile-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: var(--white-color);
+  padding: 50px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.profile-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+  width: 200px;
+}
+
+/* 胸から上にトリミングし、背景が暗めなので少し明るく補正 */
+.profile-photo-frame {
+  width: 100%;
+  aspect-ratio: 1 / 1.1;
+  overflow: hidden;
+  border-radius: 6px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0%;
+  transform: scale(1.15);
+  transform-origin: 50% 20%;
+  filter: brightness(1.18) contrast(1.02) saturate(1.05);
+}
+
+.profile-badge {
+  width: 90px;
+  height: auto;
+}
+
+.profile-body p {
+  margin: 0;
+}
+
+.profile-role {
+  color: var(--dark-gray-color);
+  font-size: 0.95em;
+}
+
+.profile-name {
+  font-size: 2em;
+  font-weight: 700;
+  color: var(--primary-color);
+  letter-spacing: 0.1em;
+  margin: 4px 0 10px !important;
+}
+
+.profile-name span {
+  font-size: 0.5em;
+  font-weight: 600;
+  letter-spacing: 0;
+  margin-right: 12px;
+  color: var(--dark-gray-color);
+}
+
+.profile-history {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 20px;
+  margin: 28px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--gray-color);
+  font-size: 0.95em;
+  text-align: left;
+}
+
+.profile-history dt {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.profile-history dd {
+  margin: 0;
+  color: var(--dark-gray-color);
+  line-height: 1.7;
+}
+
+.profile-qualifications {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  text-align: left;
+}
+
+.profile-qualifications li {
+  font-weight: 600;
+  color: var(--primary-color);
+  border-left: 4px solid var(--accent-color);
+  padding-left: 10px;
+  margin-bottom: 8px;
+}
+
+.profile-qualifications span {
+  font-weight: 400;
+  font-size: 0.85em;
+  color: var(--dark-gray-color);
+}
+
+.profile-message {
+  line-height: 1.9;
+  color: var(--text-color);
+}
+
+@media (max-width: 768px) {
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+    padding: 30px 20px;
+  }
+  .profile-card {
+    align-items: center;
+  }
+  .profile-visual {
+    width: 170px;
+  }
+  .profile-badge {
+    width: 80px;
+  }
+  .profile-message {
+    text-align: left;
+  }
+}
+
+/* Seminars Section */
+.seminar-list {
+  list-style: none;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.seminar-list li {
+  display: flex;
+  gap: 30px;
+  padding: 24px 10px;
+  border-bottom: 1px solid var(--gray-color);
+}
+
+.seminar-list li:first-child {
+  border-top: 1px solid var(--gray-color);
+}
+
+.seminar-list p {
+  margin: 0;
+}
+
+.seminar-date {
+  flex-shrink: 0;
+  width: 150px;
+  line-height: 1.6;
+  font-weight: 600;
+  color: var(--accent-color);
+}
+
+.seminar-title {
+  font-size: 1.15em;
+  font-weight: 700;
+  color: var(--primary-color);
+  line-height: 1.5;
+}
+
+.seminar-title span {
+  display: inline-block;
+  font-size: 0.8em;
+  font-weight: 400;
+  color: var(--dark-gray-color);
+}
+
+.seminar-host {
+  margin-top: 6px !important;
+  color: var(--dark-gray-color);
+}
+
+@media (max-width: 640px) {
+  .seminar-list li {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
 /* Company Profile Section */
 .company-profile table {
   width: 100%;
@@ -250,8 +448,16 @@ h2 {
     margin-bottom: 15px;
     font-size: 1.4em; /* スマートフォン表示向けに調整 */
   }
+  .App-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 16px;
+  }
   .App-header nav a {
-    margin: 0 10px;
+    margin: 0;
+    font-size: 0.95em;
+    white-space: nowrap;
   }
   h2 {
     font-size: 2em;

@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/azuki-lp/static/css/main.e9729961.css",
-    "main.js": "/azuki-lp/static/js/main.848c821a.js",
+    "main.css": "/azuki-lp/static/css/main.1b89c61b.css",
+    "main.js": "/azuki-lp/static/js/main.8881a377.js",
     "static/js/453.710c28fd.chunk.js": "/azuki-lp/static/js/453.710c28fd.chunk.js",
     "index.html": "/azuki-lp/index.html",
-    "main.e9729961.css.map": "/azuki-lp/static/css/main.e9729961.css.map",
-    "main.848c821a.js.map": "/azuki-lp/static/js/main.848c821a.js.map",
+    "main.1b89c61b.css.map": "/azuki-lp/static/css/main.1b89c61b.css.map",
+    "main.8881a377.js.map": "/azuki-lp/static/js/main.8881a377.js.map",
     "453.710c28fd.chunk.js.map": "/azuki-lp/static/js/453.710c28fd.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e9729961.css",
-    "static/js/main.848c821a.js"
+    "static/css/main.1b89c61b.css",
+    "static/js/main.8881a377.js"
   ]
 }

@@ -280,6 +280,10 @@ main > section.hero {
   letter-spacing: 0.05em;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 .service-item h3 {
   margin: 0 0 16px;
   font-family: var(--serif);

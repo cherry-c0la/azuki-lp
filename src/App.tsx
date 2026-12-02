@@ -6,7 +6,7 @@ const App: React.FC = () => {
     <div className="App">
       <header className="App-header">
         <div className="container">
-          <h1>株式会社AZUKI総合コンサルティング</h1>
+          <h1>株式会社AZUKI<wbr />総合コンサルティング</h1>
           <nav>
             <a href="#services">事業内容</a>
             <a href="#company">会社概要</a>
@@ -28,26 +28,26 @@ const App: React.FC = () => {
 
         <section id="services" className="services">
           <div className="container">
-            <h2>未来を切り拓く、5つのソリューション</h2>
+            <h2>未来を切り拓く、<wbr />5つのソリューション</h2>
             <div className="service-grid">
               <div className="service-item">
                 <h3>財務コンサルティング</h3>
                 <p>資金繰りの悩み、どんぶり勘定から脱却しませんか？キャッシュフローの改善、経営の「見える化」を徹底サポート。さらに金融機関の格付けアップに向けた取り組みを伴走支援し、盤石な経営基盤を築きます。</p>
               </div>
               <div className="service-item">
-                <h3>保険・金融商品によるリスクマネジメント</h3>
+                <h3>保険・金融商品による<wbr />リスクマネジメント</h3>
                 <p>役員退職金準備や事業承継、節税対策まで、法人・個人事業主様のあらゆるニーズに対応。オペレーティングリース等を活用した税負担の繰り延べなど、貴社の状況に最適なプランをご提案します。</p>
               </div>
               <div className="service-item">
-                <h3>税制優遇・補助金活用サポート</h3>
+                <h3>税制優遇・<wbr />補助金活用サポート</h3>
                 <p>「経営力向上計画」による税制優遇はもちろん、複雑で手間のかかる各種補助金の申請も強力にサポートします。貴社が活用できる制度を見つけ出し、採択の可能性を高める事業計画の策定から申請まで、一貫してご支援することで、新たな投資や事業展開を後押しします。</p>
               </div>
               <div className="service-item">
-                <h3>ワンストップ専門家ネットワーク</h3>
+                <h3>ワンストップ<wbr />専門家ネットワーク</h3>
                 <p>税理士はもちろん、弁護士、司法書士、社会保険労務士など、各分野の専門家と緊密に連携。あらゆる経営課題に対して、ワンストップで最適なソリューションを提供できる体制を整えています。</p>
               </div>
               <div className="service-item">
-                <h3>コミュニティ運営「大人の寺子屋」</h3>
+                <h3>コミュニティ運営<wbr />「大人の寺子屋」</h3>
                 <p>大人のための学びの場「大人の寺子屋」を運営しています。財務・税務はもちろん、アート、投資、AIなど、毎回さまざまなテーマを取り上げ、参加者同士で楽しく学び合います。業種や立場を越えた仲間との出会いが、新しい視点やビジネスのきっかけを生み出します。</p>
               </div>
             </div>
@@ -100,7 +100,7 @@ const App: React.FC = () => {
 
       <footer className="App-footer">
         <div className="container">
-          <p>&copy; 2024 株式会社AZUKI総合コンサルティング. All Rights Reserved.</p>
+          <p>&copy; 2024–{new Date().getFullYear()} 株式会社AZUKI総合コンサルティング. All Rights Reserved.</p>
         </div>
       </footer>
     </div>

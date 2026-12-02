@@ -1,7 +1,8 @@
 :root {
   --primary-color: #0d47a1; /* 信頼感のある濃い青 */
   --secondary-color: #1976d2; /* やや明るい青 */
-  --accent-color: #f57c00; /* アクセントのオレンジ */
+  --accent-color: #8e3b36; /* アクセントの小豆色（社名AZUKIにちなむ） */
+  --accent-hover-color: #a8473f;
   --text-color: #333;
   --bg-color: #f4f7f9;
   --white-color: #ffffff;
@@ -47,6 +48,9 @@ body {
   font-size: 1.8em;
   color: var(--primary-color);
   font-weight: 700;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-align: center;
 }
 
 .App-header nav a {
@@ -76,6 +80,8 @@ h2 {
   color: var(--primary-color);
   margin-bottom: 60px;
   font-weight: 700;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 /* Hero Section */
@@ -107,10 +113,43 @@ h2 {
 }
 
 /* Services Section */
+/* PC: 上段3枚・下段2枚を横幅いっぱいに並べる（6分割グリッド） */
 .service-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(6, 1fr);
   gap: 30px;
+}
+
+.service-item {
+  grid-column: span 2;
+}
+
+.service-item:nth-child(n+4) {
+  grid-column: span 3;
+}
+
+/* タブレット: 2列。最後の1枚は横幅いっぱい */
+@media (max-width: 1000px) {
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .service-item,
+  .service-item:nth-child(n+4) {
+    grid-column: span 1;
+  }
+  .service-item:last-child:nth-child(odd) {
+    grid-column: span 2;
+  }
+}
+
+/* スマホ: 1列 */
+@media (max-width: 640px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+  .service-item:last-child:nth-child(odd) {
+    grid-column: span 1;
+  }
 }
 
 .service-item {
@@ -128,7 +167,10 @@ h2 {
 }
 
 .service-item h3 {
-  font-size: 1.5em;
+  font-size: 1.35em;
+  line-height: 1.4;
+  word-break: keep-all; /* 言葉の途中で改行しない（<wbr>の位置で折り返す） */
+  overflow-wrap: anywhere;
   color: var(--primary-color);
   margin-top: 0;
   margin-bottom: 15px;
@@ -186,7 +228,7 @@ h2 {
 }
 
 .cta-button:hover {
-  background-color: #fb8c00; /* 少し濃いオレンジ */
+  background-color: var(--accent-hover-color);
   transform: translateY(-3px);
 }
 

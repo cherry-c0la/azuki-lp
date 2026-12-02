@@ -61,7 +61,7 @@ const App: React.FC = () => {
                 </tr>
                 <tr>
                   <th>所在地</th>
-                  <td>大阪府門真市新橋町3-3-304</td>
+                  <td>大阪府門真市柳町11番23号　アウローラ102号室</td>
                 </tr>
                 <tr>
                   <th>設立</th>
@@ -89,7 +89,7 @@ const App: React.FC = () => {
             <h2>お問い合わせ</h2>
             <p>ご相談、サービスに関するご質問など、お気軽にお問い合わせください。</p>
             {/* 実際のフォームは後工程で実装します */}
-            <a href="mailto:info@azuki-consulting.com" className="cta-button">メールでのお問い合わせ</a>
+            <a href="mailto:azuki-consulting@ncs.jp.net" className="cta-button">メールでのお問い合わせ</a>
           </div>
         </section>
       </main>

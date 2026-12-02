@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/azuki-lp/static/css/main.f4b78e76.css",
-    "main.js": "/azuki-lp/static/js/main.7978f4ba.js",
+    "main.css": "/azuki-lp/static/css/main.41bad80d.css",
+    "main.js": "/azuki-lp/static/js/main.70b57c50.js",
     "static/js/453.710c28fd.chunk.js": "/azuki-lp/static/js/453.710c28fd.chunk.js",
     "static/media/yamamoto-naoki.jpg": "/azuki-lp/static/media/yamamoto-naoki.a0f3fd6d2c01aec6cf29.jpg",
     "static/media/zaimu-nintei-advisor.png": "/azuki-lp/static/media/zaimu-nintei-advisor.56b16ce012ae8bec981b.png",
     "index.html": "/azuki-lp/index.html",
-    "main.f4b78e76.css.map": "/azuki-lp/static/css/main.f4b78e76.css.map",
-    "main.7978f4ba.js.map": "/azuki-lp/static/js/main.7978f4ba.js.map",
+    "main.41bad80d.css.map": "/azuki-lp/static/css/main.41bad80d.css.map",
+    "main.70b57c50.js.map": "/azuki-lp/static/js/main.70b57c50.js.map",
     "453.710c28fd.chunk.js.map": "/azuki-lp/static/js/453.710c28fd.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.f4b78e76.css",
-    "static/js/main.7978f4ba.js"
+    "static/css/main.41bad80d.css",
+    "static/js/main.70b57c50.js"
   ]
 }

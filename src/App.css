@@ -373,7 +373,7 @@ main > section.hero {
 /* ---------- Message（代表メッセージ） ---------- */
 .message {
   display: grid;
-  grid-template-columns: minmax(0, 300px) 1fr;
+  grid-template-columns: minmax(0, 240px) 1fr;
   gap: 72px;
   align-items: start;
   max-width: 1000px;
@@ -842,8 +842,8 @@ main > section.hero {
   .message-photo {
     position: relative;
     top: auto;
-    width: 56%;
-    max-width: 220px;
+    width: 48%;
+    max-width: 180px;
     margin: 0 auto;
   }
   .message-photo::before {

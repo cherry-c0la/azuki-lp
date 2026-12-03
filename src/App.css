@@ -285,7 +285,7 @@ main > section.hero {
   background-color: var(--paper);
 }
 
-/* PC: 上段3枚・下段2枚を横幅いっぱいに並べる（6分割グリッド） */
+/* PC: 上段2枚・下段3枚を横幅いっぱいに並べる（6分割グリッド） */
 .service-grid {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
@@ -300,7 +300,7 @@ main > section.hero {
   border-top: 2px solid var(--navy);
 }
 
-.service-item:nth-child(n+4) {
+.service-item:nth-child(-n+2) {
   grid-column: span 3;
 }
 
@@ -352,7 +352,7 @@ main > section.hero {
     grid-template-columns: repeat(2, 1fr);
   }
   .service-item,
-  .service-item:nth-child(n+4) {
+  .service-item:nth-child(-n+2) {
     grid-column: span 1;
   }
   .service-item:last-child:nth-child(odd) {
@@ -373,7 +373,7 @@ main > section.hero {
 /* ---------- Message（代表メッセージ） ---------- */
 .message {
   display: grid;
-  grid-template-columns: 5fr 7fr;
+  grid-template-columns: minmax(0, 300px) 1fr;
   gap: 72px;
   align-items: start;
   max-width: 1000px;
@@ -469,9 +469,11 @@ main > section.hero {
   font-size: 1.05em;
 }
 
+/* 署名は右寄せのかたまりにして、中の行は左端をそろえる */
 .message-sign {
-  margin-top: 44px;
-  text-align: right;
+  width: fit-content;
+  margin: 44px 0 0 auto;
+  text-align: left;
 }
 
 .message-sign p {
@@ -840,8 +842,8 @@ main > section.hero {
   .message-photo {
     position: relative;
     top: auto;
-    width: 72%;
-    max-width: 300px;
+    width: 56%;
+    max-width: 220px;
     margin: 0 auto;
   }
   .message-photo::before {

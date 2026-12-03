@@ -200,12 +200,45 @@ main > section.hero {
   overflow-wrap: anywhere;
 }
 
+.hero .subtitle > span {
+  display: block;
+}
+
+.hero .subtitle .subtitle-main {
+  margin-bottom: 6px;
+  color: #e6cf9f;
+  opacity: 1;
+}
+
+.hero .subtitle .subtitle-sub {
+  font-size: 0.82em;
+}
+
 .hero-lead {
-  max-width: 640px;
+  max-width: 680px;
   margin: 0 0 48px;
   font-size: 1em;
   line-height: 2;
   opacity: 0.85;
+}
+
+.hero-lead p {
+  margin: 0 0 1em;
+}
+
+.hero-lead p:last-child {
+  margin-bottom: 0;
+}
+
+/* 社名は「株式会社AZUKI」の後ろでだけ改行させる */
+.co-name {
+  word-break: keep-all;
+}
+
+/* 句読点と <wbr> の位置でだけ改行させる */
+.keep {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 .hero-actions {
@@ -294,6 +327,18 @@ main > section.hero {
   letter-spacing: 0.05em;
 }
 
+.service-catch {
+  margin: -4px 0 16px;
+  font-family: var(--serif);
+  font-size: 1.02em;
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
 .service-item p:last-child {
   margin: 0;
   font-size: 0.95em;
@@ -330,13 +375,15 @@ main > section.hero {
   display: grid;
   grid-template-columns: 5fr 7fr;
   gap: 72px;
-  align-items: center;
+  align-items: start;
   max-width: 1000px;
   margin: 0 auto 80px;
 }
 
+/* PC: 本文が長いので、読み進めても写真が横に残るようにする */
 .message-photo {
-  position: relative;
+  position: sticky;
+  top: 120px;
 }
 
 /* 写真の後ろに少しずらした色面を敷いて奥行きを出す */
@@ -361,7 +408,7 @@ main > section.hero {
   object-fit: cover;
   object-position: 50% 8%;
   transform: none;
-  filter: brightness(1.18) contrast(1.02) saturate(1.05);
+  filter: none;
 }
 
 .message-catch {
@@ -388,6 +435,38 @@ main > section.hero {
 .message-body p {
   margin: 0 0 1.4em;
   line-height: 2.1;
+}
+
+.message-body .message-reflect {
+  margin: 2em 0;
+  padding-left: 20px;
+  border-left: 2px solid var(--gold);
+  font-family: var(--serif);
+  color: var(--navy);
+}
+
+.message-body .message-motto {
+  margin: 2.2em 0 1.2em;
+  font-family: var(--serif);
+  color: var(--navy);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.message-motto > strong,
+.message-motto > span {
+  display: block;
+}
+
+.message-motto strong {
+  font-size: 1.25em;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.message-motto > span {
+  margin-top: 4px;
+  font-size: 1.05em;
 }
 
 .message-sign {
@@ -636,6 +715,8 @@ main > section.hero {
 }
 
 .contact p {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
   font-size: 1.05em;
   margin: 0 0 40px;
   color: var(--muted);
@@ -757,6 +838,8 @@ main > section.hero {
     margin-bottom: 48px;
   }
   .message-photo {
+    position: relative;
+    top: auto;
     width: 72%;
     max-width: 300px;
     margin: 0 auto;
